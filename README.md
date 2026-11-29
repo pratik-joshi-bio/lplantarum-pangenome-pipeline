@@ -1,4 +1,9 @@
 # lplantarum-pangenome-pipeline
+
+Hybrid assembly and pangenome analysis of *Lactiplantibacillus plantarum* to study habitat adaptation across dairy, plant and gut isolates.
+
+**Status:** Week 1 complete (QC and hybrid assembly of one isolate). Commands: `scripts/week1_assembly.sh`.
+
 ## Data
 - Organism: *Lactiplantibacillus plantarum*
 - Source: *Drosophila melanogaster* gut isolate
@@ -47,7 +52,8 @@
   instead of relying on one arbitrary placement.
 
 ## Tools
-fastp 1.4.0 · NanoPlot · Filtlong · Flye 2.9.7 · BWA · Polypolish · sra-tools
+All tools were installed with conda; exact versions are in `environment.yml`.
+On Apple silicon, recreate it in Intel mode: `CONDA_SUBDIR=osx-64 conda env create -f environment.yml`
 
 ## Next steps
 - Quality check: BUSCO / CheckM completeness
