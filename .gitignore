@@ -31,3 +31,4 @@ databases/
 .DS_Store
 
 !results/assembly/final_assembly.fasta
+results/flye/
