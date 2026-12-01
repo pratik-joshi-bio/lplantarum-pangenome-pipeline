@@ -39,6 +39,10 @@ Hybrid assembly and pangenome analysis of *Lactiplantibacillus plantarum* to stu
 - Polishing increased the chromosome by 9 bp and contig_4 by 2 bp (net +11 bp),
   consistent with correction of Nanopore homopolymer deletions.
 
+- Completeness (BUSCO, lactobacillaceae_odb12.2): 99.2% complete
+  (98.3% single-copy, 1.0% duplicated, 0.2% fragmented, 0.6% missing; n = 519).
+  Low duplication suggests no contamination.
+
 ## Decisions
 - **Hybrid assembly (long-read first, then short-read polishing):** long reads resolve
   repeats and give complete replicons; accurate short reads correct small errors.
@@ -56,7 +60,6 @@ All tools were installed with conda; exact versions are in `environment.yml`.
 On Apple silicon, recreate it in Intel mode: `CONDA_SUBDIR=osx-64 conda env create -f environment.yml`
 
 ## Next steps
-- Quality check: BUSCO / CheckM completeness
 - Annotation with Bakta
 - Investigate contig_1 (BLAST) and whether contig_3 can be circularised
 - Wrap steps in a Nextflow pipeline with Docker
