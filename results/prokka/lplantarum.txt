@@ -1,0 +1,7 @@
+organism: Lactiplantibacillus plantarum strain 
+contigs: 5
+bases: 3495582
+CDS: 3319
+rRNA: 16
+tRNA: 77
+tmRNA: 1
