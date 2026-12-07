@@ -1,0 +1,383 @@
+accession	strain	isolation_source	habitat
+GCA_000931425.2	B21	Vietnamese fermented sausage (nem chua)	meat_fish
+GCA_001278015.1	5-2	fermented soybean	plant
+GCA_001296095.1	ZS2058	sauerkraut	plant
+GCA_001302645.1	HFC8	faecal sample	host_gut
+GCA_001331925.2	WLPL04	breast of healthy woman	host_gut
+GCA_001484005.1	LZ95	baby stool	host_gut
+GCA_001596095.1	JBE245	meju, fermented soybean paste	plant
+GCA_001617525.2	CAUH2	Sichuan pickle vegetables	plant
+GCA_001659745.1	LZ206	raw cow milk	dairy
+GCA_001660025.1	LZ227	raw cow milk	dairy
+GCA_001672035.1	NCU116	Nanchang	other
+GCA_001704315.1	KP	whole fly	host_gut
+GCA_001704335.1	DF	whole fly	host_gut
+GCA_001715615.1	LY-78	fermented chinese cabbage	plant
+GCA_001874125.1	C410L1	pit mud	other
+GCA_001880185.2	MF1298	Fermented sausage, Norway	meat_fish
+GCA_001990145.1	RI-113	fermented salami	meat_fish
+GCA_002005385.2	10CH	cheese	dairy
+GCA_002024845.1	CLP0611	environment	other
+GCA_002109405.1	JBE490	Nuruk, Korean traditional beverage starter	plant
+GCA_002116955.1	BLS41	kimchi	plant
+GCA_002117245.1	TMW 1.25	raw sausage	meat_fish
+GCA_002117265.1	TMW 1.277	palm wine	plant
+GCA_002117285.1	TMW 1.708	raw sausage	meat_fish
+GCA_002117305.1	TMW 1.1623	missing	other
+GCA_002173655.1	SRCM102022	food	other
+GCA_002205775.2	LPL-1	fermented fish	meat_fish
+GCA_002286275.1	LP3	kimchi	plant
+GCA_002576835.1	PC520	Chinese fermented food-pickles	plant
+GCA_002749655.1	ATCC 8014	unkown	other
+GCA_002868755.1	KC3	kimchi	plant
+GCA_002868775.1	K259	kimchi	plant
+GCA_002895245.1	LM1004	napa cabbage kimchi	plant
+GCA_002943545.1	X7021	brine of stinky tofu	plant
+GCA_002948215.1	KC28	Fermented Kimchi	plant
+GCA_003076435.1	plantarum	weaned piglets	host_gut
+GCA_003097595.1	LQ80	pig feed from feed plant	host_gut
+GCA_003143915.1	HAC01	White Kimchi (Baek Kimchi)	plant
+GCA_003269405.1	SK151	kimchi	plant
+GCA_003286955.1	DSR_M2	kimchi	plant
+GCA_003325395.1	nF1	kimchi (traditional fermented korean dish)	plant
+GCA_003345375.1	TMW 1.1478	honey	other
+GCA_003352125.1	b-2	pickle	plant
+GCA_003428355.1	IDCC3501	kimchi	plant
+GCA_003586485.1	DR7	milk	dairy
+GCA_003589725.1	ZFM55	healthy infant fecal samples	host_gut
+GCA_003597595.1	ATG-K6	kimchi	plant
+GCA_003597615.1	ATG-K8	kimchi	plant
+GCA_003597635.1	ATG-K2	kimchi	plant
+GCA_003611015.1	NCIMB 700965	New Zealand cheese	dairy
+GCA_003627335.1	ZFM9	healthy infant fecal samples	host_gut
+GCA_003627355.1	ZFM4	healthy infant fecal samples	host_gut
+GCA_003692595.1	KACC 92189	missing	other
+GCA_003813125.1	LMT1-48	kimchi	plant
+GCA_003999275.1	FBL-3a	feces	host_gut
+GCA_003999605.1	Q7	Yak fermented milk	dairy
+GCA_004028295.1	YW11	Tibet kefir	dairy
+GCA_004028315.1	13_3	Tibet kefir	dairy
+GCA_004028335.1	12_3	Tibet kefir	dairy
+GCA_004087995.1	SRCM103295	food	other
+GCA_004101325.1	SRCM103311	food	other
+GCA_004101505.1	SRCM103357	food	other
+GCA_004101545.1	SRCM103361	food	other
+GCA_004101605.1	SRCM103362	food	other
+GCA_004101625.1	SRCM103418	food	other
+GCA_004101645.1	SRCM103426	food	other
+GCA_004103495.1	SRCM103472	food	other
+GCA_004103515.1	SRCM103473	food	other
+GCA_004141755.1	SRCM103297	food	other
+GCA_004141875.1	SRCM103300	food	other
+GCA_004141895.1	SRCM103303	food	other
+GCA_004319665.1	IRG1	Korean infant feces	host_gut
+GCA_004328745.1	NCIMB700965.EF.A	missing	other
+GCA_004337615.1	EM	kimchi	plant
+GCA_004730965.1	UNQLp11	Pinot noir wine	plant
+GCA_006770485.1	pc-26	healthy adult fecal sample	host_gut
+GCA_006770505.1	LLY-606	healthy adult fecal sample	host_gut
+GCA_007833595.1	Y44	turbot	meat_fish
+GCA_009619495.1	TMW 1.1308	missing	other
+GCA_009720585.1	KCCP11226	kimchi (Korean traditional fermented food)	plant
+GCA_009759825.1	83-18	human feces (woman, 60 years old)	host_gut
+GCA_009759845.1	123-17	human feces (woman, 24 years old)	host_gut
+GCA_009762745.1	8P-A3	"probiotic preparation ""Lactobacterinum"""	other
+GCA_009913615.1	SRCM100438	infant faecal	host_gut
+GCA_009913635.1	SRCM100440	infant faecal	host_gut
+GCA_009913655.1	SRCM100442	infant faecal	host_gut
+GCA_009913675.1	SRCM100995	Pickled Green Chili Peppers	plant
+GCA_009913695.1	SRCM101105	kimchi	plant
+GCA_009913795.1	SRCM101187	Kimchi without red pepper powder	plant
+GCA_009913835.1	SRCM101222	young radish kimchi	plant
+GCA_009913855.1	SRCM101518	young radish kimchi	plant
+GCA_009913975.1	SRCM102737	Soybean paste (Chonggugjang)	plant
+GCA_009914095.1	SRCM101167	Water kimchi	plant
+GCA_009937825.1	SRCM101511	Diced Radish Kimchi	plant
+GCA_010092485.1	CACC 558	Canine feces	host_gut
+GCA_012109355.1	SPC-SNU 72-2	kimchi	plant
+GCA_012974545.1	AMT74419	kimchi	plant
+GCA_013155145.1	CNEI-KCA4	Fermented Okpei-Onitsha	plant
+GCA_013305265.1	TCI507	Orange	plant
+GCA_013367715.1	Heal19	Human GI tract	host_gut
+GCA_013487805.1	BK-021	Fermented onions	plant
+GCA_013694305.1	CNEI-KCA5	Fermented Okpei-Nsukka	plant
+GCA_014041895.1	SK156	fermented food	other
+GCA_014084065.1	BCC9546	Fermented pork (nham)	meat_fish
+GCA_014840995.1	PMO08	kimchi	plant
+GCA_015377525.1	TK-P2A	probitic products	other
+GCA_015693925.1	ZDY2013	Traditional Chinese fermented soybeans	plant
+GCA_016415605.1	SHY 21-2	Sichuan Red Original Yak Yogurt	dairy
+GCA_016775685.1	S58	chinese pickle	plant
+GCA_016812075.1	CXG9	stinky xiancaigeng	plant
+GCA_016838645.1	KM2	Ripening beef	meat_fish
+GCA_016894405.1	Lp900	Ogi (red sorghum)	plant
+GCA_017068215.1	GR0512	Fu-Tsai (Fermented vegetable, food)	plant
+GCA_017068235.1	GR0128	Fu-Tsai (Fermented vegetable, food)	plant
+GCA_017351995.1	AR195	Rice wine rice syrup	plant
+GCA_017576965.1	KLDS1.0386	Traditional fermented dairy products in Inner Mongolia	dairy
+GCA_017742875.1	LRCC5314	kimchi	plant
+GCA_018351295.1	ATCC 202195	healthy infant feces	host_gut
+GCA_019076805.1	XJ25	wine	plant
+GCA_019321805.1	L75a	South China Sea	other
+GCA_019399915.1	41P	meat	meat_fish
+GCA_019425695.1	DW12	fermented food	other
+GCA_019469465.1	MSD1	curd	dairy
+GCA_020881935.1	ZW5	water	other
+GCA_021279005.2	022AE	Fermented dairy sample	dairy
+GCA_021559675.1	P9	plant	plant
+GCA_021559915.1	A8	animal droppings	other
+GCA_022558425.1	ST	tea( De'ang pickled tea)	plant
+GCA_023207995.1	LP-F1	Fermented milk	dairy
+GCA_023278325.1	MNCW_1	fermented food	other
+GCA_023347215.1	VHProbi V38	missing	other
+GCA_023348385.1	LPC904	Table Olives	plant
+GCA_023348465.1	LPIMC513	feaces	other
+GCA_023348525.1	LPT52	Raw-milk cheese	dairy
+GCA_023370155.1	JB-1	Fermented sausage	meat_fish
+GCA_023973045.1	Z.6-1	dairy starter culture	dairy
+GCA_024137845.1	DM083	tongue coating	other
+GCA_024181685.1	P9	Sour porridge	other
+GCA_024181705.1	Lp-6	Kefir	dairy
+GCA_024442115.1	LpYC41	pickle	plant
+GCA_024732385.1	Q180	feces of healthy Korean adult	host_gut
+GCA_024800605.1	SRCM210459	feces	host_gut
+GCA_024969715.1	SRCM210576	feces	host_gut
+GCA_024969905.1	SRCM210465	feces	host_gut
+GCA_024970125.1	SRCM210579	feces	host_gut
+GCA_024970145.1	SRCM210580	feces	host_gut
+GCA_024970165.1	SRCM210797	feces	host_gut
+GCA_025144505.1	HMX2	Northeast sauerkraut	plant
+GCA_025723165.1	BF_15	the feces of breast-fed infants	host_gut
+GCA_026153115.1	L55	kimchi	plant
+GCA_026183415.1	BRD_L15	stool	host_gut
+GCA_026689375.1	BC015	Chinese sauerkraut	plant
+GCA_026976315.1	SRCM101587	kimchi	plant
+GCA_027474465.1	LL441	Traditional cheese	dairy
+GCA_027557615.1	FLPL05	feces	host_gut
+GCA_027920405.1	ZW59	GUT	host_gut
+GCA_028201575.1	P6	breast milk	host_gut
+GCA_028411375.1	Gmze16	kombucha	other
+GCA_028768485.1	SMB758	kimchi	plant
+GCA_029537295.1	CYLB47	fermented mustard green	other
+GCA_029542245.1	EN6	Phyllosphere Endophyte	other
+GCA_029543005.1	KF511	kimchi	plant
+GCA_029590535.1	ZFM518	Infant feces	host_gut
+GCA_029637825.1	SPC-SNU-72-1	kimchi	plant
+GCA_029854235.1	MA2	Tibet	other
+GCA_029854335.1	MY04	Fermented bamboo shoots	plant
+GCA_030061915.1	LPgoji	wolfberry	plant
+GCA_030061935.1	B3	blueberry	plant
+GCA_030061955.1	B4	blueberry	plant
+GCA_030061985.1	SS6	mulberry	plant
+GCA_030253605.1	YY-112	waxberry	plant
+GCA_030406025.1	LM1215	vaginal fluid	host_gut
+GCA_030463605.1	HC-2	gut	host_gut
+GCA_030503695.1	BC299	fermented kimchi	plant
+GCA_030758995.1	RS20D	fermented vegetable	plant
+GCA_031348585.1	KCKM 0597	kimchi	plant
+GCA_031432955.1	KCKM 0112	kimchi	plant
+GCA_031583165.1	JGS49	Pickled asparagus	plant
+GCA_031596315.1	VHProbi SY	kimchi	plant
+GCA_031597175.1	VHProbi QSH01	kimchi	plant
+GCA_031876755.1	SYBC-SM2	bee bread	host_gut
+GCA_031877725.1	SYBC-SM3	bee bread	host_gut
+GCA_032602185.1	IS-10506	Dadih (a traditional fermented buffalo milk Indonesian yogurt)	dairy
+GCA_032818175.1	Ep-M17	pearl gentian grouper	other
+GCA_032920365.1	MSJK0048	pickled cowpea	plant
+GCA_032921125.1	MSJK0068	Winter pickled vegetables	plant
+GCA_033024555.1	MDBL 269	vaginal cavity	host_gut
+GCA_033802745.1	GA_C_14	gajami sikhae	other
+GCA_033802805.1	SN21-2	chicken	host_gut
+GCA_034422915.1	YW2189	milk	dairy
+GCA_034426955.1	J50	Broad bean paste	other
+GCA_034478365.1	S034-52w-2	Infant feces	host_gut
+GCA_034479655.1	CYLB2146	Infant feces	host_gut
+GCA_035328725.1	S96-52w	Infant feces	host_gut
+GCA_035336205.1	CYLB101	fermented food	other
+GCA_035338015.1	CYLB561	fermented food	other
+GCA_036259715.1	VHProbi M25	Camel	other
+GCA_036287535.1	Lap	fermented bean curd	dairy
+GCA_036321505.1	CGMCC 14177	Chinese fermented cereal foods	plant
+GCA_036416335.1	IMAUJBP3	homemade smoked horse intestines	host_gut
+GCA_037094665.1	Lrld-22	food_industry_fermented yak dairy products	dairy
+GCA_037414365.1	CUDS1902	feces	host_gut
+GCA_037414405.1	CUDS1073	feces	host_gut
+GCA_038024955.1	LP140	cheese	dairy
+GCA_038096155.1	L75	Elymus nutan	other
+GCA_038592865.1	CS3	food	other
+GCA_038743365.1	HOM2217	human milk	host_gut
+GCA_039725565.1	DMDL 9010	fermented mustard	other
+GCA_039954855.1	AHQ-14	dairy products	dairy
+GCA_040268325.1	TCI837	raisin	other
+GCA_040271445.1	SCZH-7	mountain	other
+GCA_040356725.1	FNZ042	cheese	dairy
+GCA_040448705.1	Z45	food	other
+GCA_040536935.1	ZY-1	traditional fermented food	other
+GCA_040790815.1	AUSA002	breast milk from healthy nursing mother	host_gut
+GCA_040790905.1	AUSA004	breast milk from healthy nursing mother	host_gut
+GCA_040822455.1	BR2-12	infant feces	host_gut
+GCA_041080595.1	NS2301M	kimchi	plant
+GCA_041222805.1	BD-LP	intestinal structure	host_gut
+GCA_041297935.1	PM8	milk	dairy
+GCA_041344935.1	HD02	kimchi	plant
+GCA_041531555.1	G2Lp	intestine	host_gut
+GCA_041725645.1	JY067	dairy products	dairy
+GCA_041927215.1	YH001	fermented food kimchi	plant
+GCA_041941405.1	GBW-LP001	intestine	host_gut
+GCA_042691645.1	LP01	missing	other
+GCA_044095195.1	AFY-10	food	other
+GCA_045010365.1	BR-12	Fermented meat products	meat_fish
+GCA_045159745.1	WHH1701	solid powder	other
+GCA_045348015.1	NML21	plantarum	plant
+GCA_045348195.1	TCI999	century-old book	other
+GCA_045838485.1	MJ726	Fermentation food	other
+GCA_046097075.1	LP104	Korean kimchi	plant
+GCA_046109905.1	TCI227	fermented rice soup	plant
+GCA_046244405.1	LP8	Thai-style fermented shrimp	other
+GCA_046843265.1	KM119	Fermented sausages	meat_fish
+GCA_047041085.1	G2	Green tea	plant
+GCA_047223445.1	LP45	Traditional dairy products	dairy
+GCA_047224495.1	LP06	cheese	dairy
+GCA_047277305.1	ZJ316PV	missing	other
+GCA_047495545.1	OBM7	milk	dairy
+GCA_047649195.1	V2	milk	dairy
+GCA_048008025.1	LP4	plant	plant
+GCA_048009075.1	C2	plant	plant
+GCA_048541615.1	ZG308	vinegar grains	other
+GCA_048568895.1	6Y-15	not collected	other
+GCA_049177195.1	W43	pickle	plant
+GCA_049177205.1	W32	pickle	plant
+GCA_049188355.1	CQ01-107	Fermented sausages	meat_fish
+GCA_049190885.1	LPJBC5	curd	dairy
+GCA_049241955.1	BLP3	Buckwheat	plant
+GCA_049330845.1	kfsvi1	feces	host_gut
+GCA_049477935.1	DH24	breast milk	host_gut
+GCA_049532565.1	BIA	orange fruit	plant
+GCA_049942725.1	KU210152	kimchi	plant
+GCA_049942745.1	KU15149	kimchi	plant
+GCA_049990875.1	R26	intestine	host_gut
+GCA_050563485.1	BIM B-492D	silage from reed fescue (Festuca arundinacea Schreb.)	plant
+GCA_050572625.1	NX69	Ningxia	other
+GCA_050613195.1	ELPL27	fecal sample	host_gut
+GCA_050613265.1	A45	midgut	host_gut
+GCA_050920835.1	NCU0011190	Kimchi fermentation liquid	plant
+GCA_051123805.1	Z43	fermented sausage	meat_fish
+GCA_051217015.1	PL-02	gut	host_gut
+GCA_051225605.1	CLP51	feces	host_gut
+GCA_051352425.1	CYLB565	food	other
+GCA_051557165.1	NX87	yogurt	dairy
+GCA_051860185.1	0111	gut	host_gut
+GCA_051903995.1	Hi188	fermented tofu	plant
+GCA_051918085.1	HL-PL05	Pickled Chinese cabbage	plant
+GCA_052037465.1	ZR79	Yunnan paocai	other
+GCA_052063245.1	MY-2	kimchi	plant
+GCA_052232885.1	HP-B1280	raw milk	dairy
+GCA_052373675.1	HQ04	kimchi	plant
+GCA_052373895.1	M2-3	kimchi	plant
+GCA_052386115.1	CYLB2739	stool	host_gut
+GCA_052438955.1	HJ4	human skin	host_gut
+GCA_052692365.1	MTY101	radish kimchi	plant
+GCA_052692615.1	K4	kimchi	plant
+GCA_053570545.1	FM-LP-BC17	traditional fermented kimchi	plant
+GCA_054113425.1	RLP74	feces	host_gut
+GCA_054484395.1	GR0585	human feces	host_gut
+GCA_054695985.1	5S-5	fermented food	other
+GCA_054918155.1	ZJY-2	pickle	plant
+GCA_055234055.1	GL4	kimchi	plant
+GCA_055381955.1	TUA 1490L	tomato	plant
+GCA_055502575.1	Ali.Plateau.LP	milk	dairy
+GCA_055809795.1	KCTC 33133	kimchi	plant
+GCA_056175105.1	S2	mustard leaf kimchi	plant
+GCA_056490545.1	L-1224	Pickle	plant
+GCA_056618465.1	BIM B-404D	silage from cereal grass mixture	plant
+GCA_056644985.1	K5	kimchi	plant
+GCA_056725865.1	D10	kefir	dairy
+GCA_056739195.1	dy-1	pickle	plant
+GCA_056821015.1	HP-B1718	cheese curd	dairy
+GCA_056858315.1	Pm001	Healthy human feces	host_gut
+GCA_057073515.1	H10	Chongqing city, China	other
+GCA_057073525.1	H05	Chongqing city, China	other
+GCA_057073535.1	HO4	Chongqing city, China	other
+GCA_057073965.1	SC27	Cupei	other
+GCA_057074005.1	P87	paper mulberry silage	plant
+GCA_057365125.1	LAB-GS-CSR1	silage	plant
+GCA_057400285.1	XHQ-007	cultivaton substrate	other
+GCA_057400295.1	WYP	cultivaton substrate	other
+GCA_057418535.1	AR307	Jiangxi pickle in China	plant
+GCA_057418565.1	AR326	Henan pickles in China	plant
+GCA_057418615.1	AR495	fermented food	other
+GCA_057418625.1	AR501	Shaoxin rice wine	plant
+GCA_057418635.1	AR113	China	other
+GCA_057457675.1	HME4	feces	host_gut
+GCA_057736435.1	N4	naturally fermented fish suancai	meat_fish
+GCA_057736635.1	LA-4	silage	plant
+GCA_057785035.1	25	feces	host_gut
+GCA_057786755.1		the stool of an eight-month-old breastfed infant	host_gut
+GCA_058066585.1	NR1-7	fermented meat	meat_fish
+GCA_058091815.1	DPUL-F232	Traditional fermented milk from Xinjiang	dairy
+GCA_058134385.1	UCPH LP2	Milk (lait caille)	dairy
+GCA_058134395.1	UCPH LP8	Maize (mawe)	plant
+GCA_058134425.1	UFLA CH54	Cocoa beans	plant
+GCA_058134455.1	UCPH LP9	Maize (mawe)	plant
+GCA_058134485.1	UCPH LP3	Sorghum (mawe)	plant
+GCA_058134505.1	UCPH LP1	Milk (lait caille)	dairy
+GCA_058134515.1	UFLA SAU96	Sausage	meat_fish
+GCA_058134545.1	UCPH LP10	Milk (nunu)	dairy
+GCA_058134565.1	UCPH LP6	Maize (mawe)	plant
+GCA_058134575.1	UCPH LP4	Sorghum (mawe)	plant
+GCA_058134625.1	UCPH LP12	Milk (nunu)	dairy
+GCA_058134635.1	UFLA CH8	Cocoa beans	plant
+GCA_058134785.1	UFLA CH3	Cocoa beans	plant
+GCA_058134795.1	UFLA CH31	Cocoa beans	plant
+GCA_058134825.1	UCPH LP13	Cocoa beans	plant
+GCA_058134845.1	UCPH LP5	Sorghum (mawe)	plant
+GCA_058134875.1	UCPH LP11	Milk (nunu)	dairy
+GCA_058134895.1	UFLA CH93	Cocoa beans	plant
+GCA_058134955.1	UFLA CH1	Cocoa beans	plant
+GCA_058135345.1	UCPH LP7	Maize (mawe)	plant
+GCA_058437055.1	KUFM11	fermented vegetable	plant
+GCA_059488785.1	BH3-1	Traditional homemade fermented milk with surface curd	dairy
+GCA_059547555.1		homemade Chinese sauerkraut	plant
+GCA_059620905.1	AMS-19	watery kimchi	plant
+GCA_059621345.1	COC6726	feces	host_gut
+GCA_059621365.1	JNU827	kimchi	plant
+GCA_059684965.1	SLpl048	Fermented meat	meat_fish
+GCA_059946885.1	DLP413	Fermented dairy product	dairy
+GCA_059995395.1	IZITR_24	pickled vegetables	plant
+GCA_059995405.1	HME10	feces	host_gut
+GCA_059995415.1	HME1	feces	host_gut
+GCA_060679025.1	L7	not collected	other
+GCA_060679075.1	X31	not collected	other
+GCA_061235085.1	DMLP30	kimchi	plant
+GCA_061573035.1	LC01	Jiangshui	other
+GCA_062004066.1	GXS77	Pickle	plant
+GCA_062009609.1	SLpl014	kimchi	plant
+GCA_062023746.1	InaCC B149	Langsat fruit (Lansium domesticum)	plant
+GCA_062029451.1	K1	organs	other
+GCA_062070558.1	ATCC 14917	pickled cabbage	plant
+GCA_062090165.1	P1-13	kimchi	plant
+GCA_062100624.1	Cf-GZ-TH-C2-02	gut	host_gut
+GCA_062103879.1	NST 1805	traditional Korean kimchi	plant
+GCA_964200455.1	CIRM-BIA777	Cheese (Majojero)	dairy
+GCA_965286275.1	E-78076	Beer	other
+GCA_965286415.1	2MM1	Hemp	other
+GCA_965286495.1	HF-IBB-082	Bors	other
+GCA_965286625.1	IBB-BR9	Braga	other
+GCA_000466905.3	2025	milk products	dairy
+GCA_001272315.2	CGMCC 1.557	missing	other
+GCA_001908455.1	TS12	Stinky Tofu	plant
+GCA_002174195.1		food	other
+GCA_002906875.1	LB1-2	beehive	other
+GCA_003952885.1	nF1-FD	kimchi	plant
+GCA_005576935.1	SKO-001	Angelica gigas Nakai root surface	other
+GCA_013256965.1	G1	wheat germ	plant
+GCA_018588605.2	M19	Motal cheese	dairy
+GCA_018588615.2	M17	Motal cheese	dairy
+GCA_018588665.2	M8	Motal cheese	dairy
+GCA_019211765.1	GR1184	food	other
+GCA_019211785.1	GR1187	food	other
+GCA_021650875.1	GR1186	food	other
+GCA_046529735.1	BSe	missing	other
+GCA_051990715.1	SST-9961	Citrus fruit	plant
+GCA_059642805.1	SLpl116	fecal sample	host_gut
+GCA_000338115.2	ZJ316	healthy newborn fecal sample	host_gut

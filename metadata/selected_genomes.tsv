@@ -1,0 +1,49 @@
+accession	strain	isolation_source	habitat
+GCA_002109405.1	JBE490	Nuruk, Korean traditional beverage starter	plant
+GCA_002116955.1	BLS41	kimchi	plant
+GCA_002117265.1	TMW 1.277	palm wine	plant
+GCA_003597595.1	ATG-K6	kimchi	plant
+GCA_003952885.1	nF1-FD	kimchi	plant
+GCA_004730965.1	UNQLp11	Pinot noir wine	plant
+GCA_009913975.1	SRCM102737	Soybean paste (Chonggugjang)	plant
+GCA_023348385.1	LPC904	Table Olives	plant
+GCA_026976315.1	SRCM101587	kimchi	plant
+GCA_030061985.1	SS6	mulberry	plant
+GCA_054918155.1	ZJY-2	pickle	plant
+GCA_059620905.1	AMS-19	watery kimchi	plant
+GCA_001659745.1	LZ206	raw cow milk	dairy
+GCA_003611015.1	NCIMB 700965	New Zealand cheese	dairy
+GCA_018588605.2	M19	Motal cheese	dairy
+GCA_018588615.2	M17	Motal cheese	dairy
+GCA_018588665.2	M8	Motal cheese	dairy
+GCA_038024955.1	LP140	cheese	dairy
+GCA_047224495.1	LP06	cheese	dairy
+GCA_047649195.1	V2	milk	dairy
+GCA_049190885.1	LPJBC5	curd	dairy
+GCA_055502575.1	Ali.Plateau.LP	milk	dairy
+GCA_058091815.1	DPUL-F232	Traditional fermented milk from Xinjiang	dairy
+GCA_059488785.1	BH3-1	Traditional homemade fermented milk with surface curd	dairy
+GCA_000931425.2	B21	Vietnamese fermented sausage (nem chua)	meat_fish
+GCA_001880185.2	MF1298	Fermented sausage, Norway	meat_fish
+GCA_001990145.1	RI-113	fermented salami	meat_fish
+GCA_002117245.1	TMW 1.25	raw sausage	meat_fish
+GCA_002117285.1	TMW 1.708	raw sausage	meat_fish
+GCA_002205775.2	LPL-1	fermented fish	meat_fish
+GCA_007833595.1	Y44	turbot	meat_fish
+GCA_016838645.1	KM2	Ripening beef	meat_fish
+GCA_045010365.1	BR-12	Fermented meat products	meat_fish
+GCA_046843265.1	KM119	Fermented sausages	meat_fish
+GCA_051123805.1	Z43	fermented sausage	meat_fish
+GCA_057736435.1	N4	naturally fermented fish suancai	meat_fish
+GCA_001704335.1	DF	whole fly	host_gut
+GCA_003627355.1	ZFM4	healthy infant fecal samples	host_gut
+GCA_003999275.1	FBL-3a	feces	host_gut
+GCA_004319665.1	IRG1	Korean infant feces	host_gut
+GCA_009759825.1	83-18	human feces (woman, 60 years old)	host_gut
+GCA_027920405.1	ZW59	GUT	host_gut
+GCA_030463605.1	HC-2	gut	host_gut
+GCA_035328725.1	S96-52w	Infant feces	host_gut
+GCA_036416335.1	IMAUJBP3	homemade smoked horse intestines	host_gut
+GCA_038743365.1	HOM2217	human milk	host_gut
+GCA_050613195.1	ELPL27	fecal sample	host_gut
+GCA_059995415.1	HME1	feces	host_gut
