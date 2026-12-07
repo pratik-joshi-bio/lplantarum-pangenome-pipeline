@@ -33,7 +33,7 @@ assessment (BUSCO) and annotation (Prokka) done. Commands: `scripts/week1_assemb
 | contig_4 | 61,448 | 167× | Yes | Plasmid (~2 copies/cell) |
 | contig_5 | 41,369 | 210× | Yes | Plasmid (~3 copies/cell) |
 | contig_3 | 55,099 | 187× | No | Likely plasmid, not closed |
-| contig_1 | 843 | 788× | No | Repeat (multiplicity 11); no genes annotated, identity under investigation |
+| contig_1 | 843 | 788× | No | Mobile element (likely insertion sequence): ~98.5–99.9% identical hits across several Lactobacillaceae species, on plasmids and chromosomes, multi-copy in each genome |
 
 - Total assembly length: 3.50 Mb.
 - Plasmid copy number estimated as plasmid coverage ÷ chromosome coverage.
