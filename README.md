@@ -19,6 +19,14 @@ assessment (BUSCO) and annotation (Prokka) done. Commands: `scripts/week1_assemb
 - Quality was high (Q30 = 93.6%), and GC content (44.2%) matched the expected value
   for L. plantarum (~44.4%), suggesting no contamination.
 
+  ### Nanopore read-length distribution (raw reads, before filtering)
+
+![Weighted histogram of Nanopore read lengths](docs/figures/nanopore_read_lengths.png)
+
+Most sequenced bases come from 2–3 kb reads (rapid barcoding kit), but a substantial tail of
+5–15 kb reads spans the ~5–6 kb rRNA operons. Filtlong retained these longer reads (read N50
+4.6 kb → 7.1 kb), which allowed the chromosome to assemble as a single circular contig.
+
 ## Assembly
 1. Nanopore reads were filtered with Filtlong (min length 1 kb, best 330 Mb kept,
    ~100× coverage). Read N50 increased from 4.6 kb to 7.1 kb.
